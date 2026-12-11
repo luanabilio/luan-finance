@@ -1,0 +1,22 @@
+LUAN FINANCE | CONTROLE DE PAGAMENTOS
+
+1. NO SUPABASE (uma vez)
+Abra seu projeto luan-finance > SQL Editor > New query.
+Abra o arquivo supabase-baixas-mensais.sql como texto, copie o conteúdo para o editor e clique em Run.
+O script cria apenas o registro de pagamentos mensais de despesas recorrentes. Ele não apaga nem altera os lançamentos existentes.
+Se houver erro, pare antes de publicar e guarde a mensagem exibida.
+
+2. NA HOSPEDAGEM
+Guarde uma cópia do index.html e do app.js atuais.
+Substitua apenas index.html e app.js na pasta onde seu app já funciona.
+Não envie o SQL nem este guia para a hospedagem. Não remova o icon.png nem o manifest.json.
+Após atualizar a hospedagem, feche e reabra o app no iPhone.
+
+3. NO APP
+Selecione o mês. Em Despesas ou Cartões, toque em “Marcar como pago”.
+Use “Desfazer baixa” se precisar voltar o lançamento para em aberto.
+No Dashboard, “Pago” e “Falta pagar” mostram as despesas e faturas do mês.
+A baixa registra pagamento integral. Ela não faz pagamento bancário e não altera o saldo previsto.
+Se a despesa for mensal, cada mês tem seu próprio status.
+
+Validação: testado com dados fictícios, sem acesso ao Supabase de produção.
